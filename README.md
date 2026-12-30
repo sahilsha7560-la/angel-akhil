@@ -34,12 +34,12 @@ After deploying, send the link to yourself on WhatsApp to check the preview.
 | `hero-bg.webp`, `dove.png` | Hero artwork |
 | `dove(1).png` | Spare dove artwork (not shown on the page) |
 | `music.mp3` | Background music |
-| `map-church.png`, `map-reception.png` | Location placeholders |
+| `venue-church.jpg`, `venue-reception.jpg` | Venue photos |
 | `og-image.png` | 1200 × 630 share preview |
 | `vercel.json` | Deployment settings |
 
 ## Common changes
 
-- **Real maps:** replace `map-church.png` / `map-reception.png`, keeping the file names (3:2, e.g. 1536 × 1024).
+- **Venue photos:** replace `venue-church.jpg` / `venue-reception.jpg`, keeping the file names (upright, 4:5).
 - **Countdown:** edit the `target` date in the script at the bottom of `index.html`.
 - **Text:** all wording is in `index.html`.
