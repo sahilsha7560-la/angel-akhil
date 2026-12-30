@@ -31,7 +31,7 @@ After deploying, send the link to yourself on WhatsApp to check the preview.
 |---|---|
 | `index.html` | The whole site |
 | `aa.png`, `aa-black.png` | AA monogram (gold, black) |
-| `hero-bg.png`, `dove.png` | Hero artwork |
+| `hero-bg.webp`, `dove.png` | Hero artwork |
 | `dove(1).png` | Spare dove artwork (not shown on the page) |
 | `music.mp3` | Background music |
 | `map-church.png`, `map-reception.png` | Location placeholders |
