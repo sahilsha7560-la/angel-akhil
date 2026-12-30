@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "if [ -n \"$VERCEL_PROJECT_PRODUCTION_URL\" ]; then sed -i \"s|https://YOUR-DOMAIN|https://$VERCEL_PROJECT_PRODUCTION_URL|g\" index.html; fi",
+  "outputDirectory": "."
+}
